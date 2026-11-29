@@ -66,6 +66,13 @@ with and without them and diffs the scorecard per case. Adding or editing a
 skill means running that A/B and quoting the delta.
 
 
+## Use cases
+
+See [docs/USE_CASES.md](docs/USE_CASES.md) for what you can do with the Atlan MCP,
+with example prompts for discovery, lineage, governance, glossary, data mesh, and
+data quality.
+
+
 ## 🔍 DeepWiki: Ask Questions About This Project
 
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/atlanhq/agent-toolkit)
