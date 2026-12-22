@@ -4,6 +4,7 @@ import os
 import sys
 from typing import Any, Dict, List
 from fastmcp import FastMCP
+from fastmcp.exceptions import ToolError
 from tools import (
     search_assets,
     get_assets_by_dsl,
@@ -788,7 +789,9 @@ def create_glossaries(glossaries) -> List[Dict[str, Any]]:
     try:
         glossaries = parse_json_parameter(glossaries)
     except json.JSONDecodeError as e:
-        return {"error": f"Invalid JSON format for glossaries parameter: {str(e)}"}
+        raise ToolError(
+            f"Invalid JSON format for glossaries parameter: {str(e)}"
+        ) from e
 
     return create_glossary_assets(glossaries)
 
@@ -853,7 +856,7 @@ def create_glossary_terms(terms) -> List[Dict[str, Any]]:
     try:
         terms = parse_json_parameter(terms)
     except json.JSONDecodeError as e:
-        return {"error": f"Invalid JSON format for terms parameter: {str(e)}"}
+        raise ToolError(f"Invalid JSON format for terms parameter: {str(e)}") from e
 
     return create_glossary_term_assets(terms)
 
@@ -922,7 +925,9 @@ def create_glossary_categories(categories) -> List[Dict[str, Any]]:
     try:
         categories = parse_json_parameter(categories)
     except json.JSONDecodeError as e:
-        return {"error": f"Invalid JSON format for categories parameter: {str(e)}"}
+        raise ToolError(
+            f"Invalid JSON format for categories parameter: {str(e)}"
+        ) from e
 
     return create_glossary_category_assets(categories)
 
@@ -992,7 +997,7 @@ def create_domains(domains) -> List[Dict[str, Any]]:
     try:
         domains = parse_json_parameter(domains)
     except json.JSONDecodeError as e:
-        return {"error": f"Invalid JSON format for domains parameter: {str(e)}"}
+        raise ToolError(f"Invalid JSON format for domains parameter: {str(e)}") from e
 
     return create_data_domain_assets(domains)
 
@@ -1056,7 +1061,7 @@ def create_data_products(products) -> List[Dict[str, Any]]:
     try:
         products = parse_json_parameter(products)
     except json.JSONDecodeError as e:
-        return {"error": f"Invalid JSON format for products parameter: {str(e)}"}
+        raise ToolError(f"Invalid JSON format for products parameter: {str(e)}") from e
 
     return create_data_product_assets(products)
 
