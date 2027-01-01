@@ -1,7 +1,8 @@
 {
   "name": "atlan",
-  "description": "Atlan context layer plugin for Claude Code. Search, explore, govern, and manage your data assets through natural language. Powered by the Atlan MCP server with semantic search, lineage traversal, glossary management, data quality rules, and more.",
-  "version": "1.0.0",
+  "displayName": "Atlan: Context Layer, Data Catalog and Data Lineage",
+  "description": "Atlan context layer plugin for Claude Code. Search, explore, govern, and manage your data assets through natural language. Powered by the Atlan MCP server with semantic search, lineage traversal, glossary management, data quality rules, and more. Needs an Atlan workspace.",
+  "version": "1.0.1",
   "author": {
     "name": "Atlan",
     "email": "engineering@atlan.com",
@@ -10,6 +11,11 @@
   "homepage": "https://atlan.com/docs",
   "repository": "https://github.com/atlanhq/agent-toolkit",
   "license": "Apache-2.0",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/atlanhq/agent-toolkit#readme",
+  "supportUrl": "https://github.com/atlanhq/agent-toolkit/issues",
+  "privacyPolicyUrl": "https://atlan.com/privacy",
+  "termsOfServiceUrl": "https://atlan.com/terms",
   "keywords": [
     "data-catalog",
     "data-governance",
